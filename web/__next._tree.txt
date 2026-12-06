@@ -1,0 +1,9 @@
+:HL["/lavadero-demo/web/_next/static/chunks/0bfv_s2wxho1i.css","style"]
+:HL["/lavadero-demo/web/_next/static/media/BebasNeue_Regular-s.p.0wg--a4mmbvzk.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/lavadero-demo/web/_next/static/media/PlusJakartaSans_Bold-s.p.0kg-r8st16ton.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/lavadero-demo/web/_next/static/media/PlusJakartaSans_Medium-s.p.0t8dzwivz-vi3.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/lavadero-demo/web/_next/static/media/PlusJakartaSans_Regular-s.p.1amftdhvv59tn.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/lavadero-demo/web/_next/static/media/PlusJakartaSans_SemiBold-s.p.2qc8zi-k_yfx1.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/lavadero-demo/web/_next/static/chunks/06052avau51gq.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"pyXSogPfFjtwGS8WgLcfr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
